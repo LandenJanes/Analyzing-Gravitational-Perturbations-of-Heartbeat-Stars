@@ -1,0 +1,2 @@
+# Analyzing-Gravitational-Perturbations-of-Heartbeat-Stars
+This project models a stellar binary system using a polytropic density model for the primary star and analyzes the gravitational perturbation caused by a point-mass companion over many orbit cycles. In doing so, this project determines under what physical conditions tidal forcing from a companion can induce non-negligible oscillations in a star.
